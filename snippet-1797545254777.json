@@ -1,0 +1,10 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/mcp.json",
+  "name": "mr-agent-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for Mr AGENT - task execution, agent management, and monitoring",
+  "author": "Mr AGENT Core Team",
+  "license": "MIT",
+  "url": "https://github.com/sifatullacg/mr-agent-mcp",
+  "transport": "stdio"
+}
